@@ -1,0 +1,11 @@
+{
+  "name": "amazon-qa-automation",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:positive": "npx playwright test tests/positive-scenarios.spec.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
